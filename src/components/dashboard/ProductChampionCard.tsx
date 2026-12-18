@@ -74,7 +74,7 @@ export interface ProductChampionCardProps {
 export default function ProductChampionCard({
   nome = "Fone Bluetooth com microfone",
   ean = "7896418812365",
-  foto = "/marketplaces/produto-fone.png",
+  foto = "/marketplaces/produto.svg",
   campeaoEm = "mercado-livre",
   canaisAtivos = ["mercado-livre", "amazon", "shopee", "magalu", "tiktok-shop"],
   precoAnuncio = "R$ 89,90",
